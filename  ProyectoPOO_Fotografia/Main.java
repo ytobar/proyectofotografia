@@ -115,17 +115,21 @@ public class Main {
             }
 
             // 🔹 Se crea una foto y se asocia a la impresión
+            // 🔹 Se crea una foto y se asocia a la impresión
             Foto foto = new Foto("foto1.jpg", 2.5, "1080p");
             Foto[] fotos = { foto };
 
-            // 🔹 Se crea la impresión
-            Impresion impresion = new Impresion(10, "Impresión " + tipo, precio, tipo, fotos);
+            // 🔹 Se crea la impresión (objeto de la clase hija Impresion)
+            // la variable es de tipo Producto (clase padre)
+            Producto impresion = new Impresion(10, "Impresión " + tipo, precio, tipo, fotos);
 
-            // 🔹 Muestra los datos completos
-            impresion.mostrarImpresion();
-            impresion.imprimirFoto();
+            // 🔹 Muestra los datos completos de la impresión
+            ((Impresion) impresion).mostrarImpresion();
+            ((Impresion) impresion).imprimirFoto();
 
+            // 🔹 Se asigna el producto seleccionado
             productoSeleccionado = impresion;
+
         }
 
         // ====================== CREAR Y MOSTRAR PEDIDO ======================
