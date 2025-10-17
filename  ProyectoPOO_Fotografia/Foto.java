@@ -7,21 +7,20 @@ public class Foto {
     String resolucion;  // Resolución de la imagen (por ejemplo: "1080p" o "4K")
 
     // 🚀 Constructor: se ejecuta al crear una nueva foto
-    // Sirve para darle valores iniciales a los atributos de la clase
     public Foto(String fichero, double tamaño, String resolucion) {
-        this.fichero = fichero;        // Guarda el nombre del archivo
-        this.tamaño = tamaño;          // Guarda el tamaño del archivo
-        this.resolucion = resolucion;  // Guarda la resolución de la imagen
+        this.fichero = fichero;
+        this.tamaño = tamaño;
+        this.resolucion = resolucion;
     }
 
-    // 🖨️ Método para "imprimir" una foto (muestra un mensaje en pantalla)
+    // 🖨️ Método para "imprimir" una foto (simula que se imprime)
     public void print() {
         System.out.println("🖨️ Imprimiendo foto: " + fichero);
     }
 
     // 📸 Método para mostrar toda la información de la foto
     public void mostrarFoto() {
-        System.out.println("📸 Foto: " + fichero + 
+        System.out.println("📸 Foto: " + fichero +
                            " | Tamaño: " + tamaño + "MB" +
                            " | Resolución: " + resolucion);
     }

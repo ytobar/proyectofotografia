@@ -1,3 +1,4 @@
+
 // Importa la clase Scanner para leer datos del usuario desde el teclado
 import java.util.Scanner;
 
@@ -93,7 +94,8 @@ public class Main {
             // Se guarda la cámara seleccionada
             productoSeleccionado = camara;
 
-        // ====================== SI ELIGE IMPRESIÓN ======================
+            // ====================== SI ELIGE IMPRESIÓN ======================
+
         } else if (opcionProducto == 2) {
             System.out.println("\n=== OPCIONES DE IMPRESIÓN ===");
             System.out.println("1. A color ($100)");
@@ -104,24 +106,24 @@ public class Main {
             String tipo;
             double precio;
 
-            // Asigna tipo y precio según la opción elegida
             if (opcion == 1) {
                 tipo = "A color";
                 precio = 100.0;
-            } else if (opcion == 2) {
+            } else {
                 tipo = "Blanco y negro";
                 precio = 70.0;
-            } else {
-                tipo = "A color";
-                precio = 100.0;
             }
 
-            // Se crea una foto y se agrega a la impresión
+            // 🔹 Se crea una foto y se asocia a la impresión
             Foto foto = new Foto("foto1.jpg", 2.5, "1080p");
             Foto[] fotos = { foto };
 
-            // Se crea la impresión con su tipo y precio
+            // 🔹 Se crea la impresión
             Impresion impresion = new Impresion(10, "Impresión " + tipo, precio, tipo, fotos);
+
+            // 🔹 Muestra los datos completos
+            impresion.mostrarImpresion();
+            impresion.imprimirFoto();
 
             productoSeleccionado = impresion;
         }
