@@ -1,11 +1,10 @@
-// Importa la clase Scanner para leer datos del usuario desde el teclado
 import java.util.Scanner;
 
 // Clase principal donde se ejecuta el programa
 public class Main {
     public static void main(String[] args) {
         // Se crea un objeto Scanner para leer los datos ingresados por el usuario
-        Scanner sc = new Scanner(System.in);
+        Scanner sc= new Scanner(System.in);
 
         // ====================== DATOS DEL CLIENTE ======================
         System.out.println("=== DATOS DEL CLIENTE ===");
